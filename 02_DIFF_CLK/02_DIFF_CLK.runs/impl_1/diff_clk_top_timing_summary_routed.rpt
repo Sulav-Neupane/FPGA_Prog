@@ -1,0 +1,1893 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date              : Tue Dec 22 20:34:41 2026
+| Host              : sulav-neupane-FPGAlab running 64-bit Ubuntu 24.04.5 LTS
+| Command           : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file diff_clk_top_timing_summary_routed.rpt -pb diff_clk_top_timing_summary_routed.pb -rpx diff_clk_top_timing_summary_routed.rpx -warn_on_violation
+| Design            : diff_clk_top
+| Device            : xczu3eg-sfvc784
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+TIMING-18  Warning   Missing input or output delay  2           
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (1)
+6. checking no_output_delay (1)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (1)
+------------------------------
+ There is 1 input port with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (1)
+-------------------------------
+ There is 1 port with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      8.495        0.000                      0                   54        0.058        0.000                      0                   54        4.725        0.000                       0                    30  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock   Waveform(ns)       Period(ns)      Frequency(MHz)
+-----   ------------       ----------      --------------
+pl_clk  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+pl_clk              8.495        0.000                      0                   54        0.058        0.000                      0                   54        4.725        0.000                       0                    30  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)        pl_clk                      
+(none)                      pl_clk        
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  pl_clk
+  To Clock:  pl_clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        8.495ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.058ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.725ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             8.495ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[10]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.364ns  (logic 0.410ns (30.052%)  route 0.954ns (69.948%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.031ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.614ns = ( 12.614 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.669ns (routing 0.928ns, distribution 0.741ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.494     4.378    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[10]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.669    12.614    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[10]/C
+                         clock pessimism              0.368    12.982    
+                         clock uncertainty           -0.035    12.947    
+    SLICE_X47Y27         FDRE (Setup_CFF_SLICEL_C_R)
+                                                     -0.074    12.873    counter_inst/count_reg[10]
+  -------------------------------------------------------------------
+                         required time                         12.873    
+                         arrival time                          -4.378    
+  -------------------------------------------------------------------
+                         slack                                  8.495    
+
+Slack (MET) :             8.495ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[11]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.364ns  (logic 0.410ns (30.052%)  route 0.954ns (69.948%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.031ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.614ns = ( 12.614 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.669ns (routing 0.928ns, distribution 0.741ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.494     4.378    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[11]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.669    12.614    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[11]/C
+                         clock pessimism              0.368    12.982    
+                         clock uncertainty           -0.035    12.947    
+    SLICE_X47Y27         FDRE (Setup_DFF_SLICEL_C_R)
+                                                     -0.074    12.873    counter_inst/count_reg[11]
+  -------------------------------------------------------------------
+                         required time                         12.873    
+                         arrival time                          -4.378    
+  -------------------------------------------------------------------
+                         slack                                  8.495    
+
+Slack (MET) :             8.495ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[8]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.364ns  (logic 0.410ns (30.052%)  route 0.954ns (69.948%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.031ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.614ns = ( 12.614 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.669ns (routing 0.928ns, distribution 0.741ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.494     4.378    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[8]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.669    12.614    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[8]/C
+                         clock pessimism              0.368    12.982    
+                         clock uncertainty           -0.035    12.947    
+    SLICE_X47Y27         FDRE (Setup_AFF_SLICEL_C_R)
+                                                     -0.074    12.873    counter_inst/count_reg[8]
+  -------------------------------------------------------------------
+                         required time                         12.873    
+                         arrival time                          -4.378    
+  -------------------------------------------------------------------
+                         slack                                  8.495    
+
+Slack (MET) :             8.495ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[9]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.364ns  (logic 0.410ns (30.052%)  route 0.954ns (69.948%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.031ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.614ns = ( 12.614 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.669ns (routing 0.928ns, distribution 0.741ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.494     4.378    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[9]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.669    12.614    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[9]/C
+                         clock pessimism              0.368    12.982    
+                         clock uncertainty           -0.035    12.947    
+    SLICE_X47Y27         FDRE (Setup_BFF_SLICEL_C_R)
+                                                     -0.074    12.873    counter_inst/count_reg[9]
+  -------------------------------------------------------------------
+                         required time                         12.873    
+                         arrival time                          -4.378    
+  -------------------------------------------------------------------
+                         slack                                  8.495    
+
+Slack (MET) :             8.496ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[16]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.362ns  (logic 0.410ns (30.096%)  route 0.952ns (69.904%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.032ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.613ns = ( 12.613 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.668ns (routing 0.928ns, distribution 0.740ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.492     4.376    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[16]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.668    12.613    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[16]/C
+                         clock pessimism              0.368    12.981    
+                         clock uncertainty           -0.035    12.946    
+    SLICE_X47Y28         FDRE (Setup_AFF_SLICEL_C_R)
+                                                     -0.074    12.872    counter_inst/count_reg[16]
+  -------------------------------------------------------------------
+                         required time                         12.872    
+                         arrival time                          -4.376    
+  -------------------------------------------------------------------
+                         slack                                  8.496    
+
+Slack (MET) :             8.496ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[17]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.362ns  (logic 0.410ns (30.096%)  route 0.952ns (69.904%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.032ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.613ns = ( 12.613 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.668ns (routing 0.928ns, distribution 0.740ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.492     4.376    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[17]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.668    12.613    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[17]/C
+                         clock pessimism              0.368    12.981    
+                         clock uncertainty           -0.035    12.946    
+    SLICE_X47Y28         FDRE (Setup_BFF_SLICEL_C_R)
+                                                     -0.074    12.872    counter_inst/count_reg[17]
+  -------------------------------------------------------------------
+                         required time                         12.872    
+                         arrival time                          -4.376    
+  -------------------------------------------------------------------
+                         slack                                  8.496    
+
+Slack (MET) :             8.496ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[18]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.362ns  (logic 0.410ns (30.096%)  route 0.952ns (69.904%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.032ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.613ns = ( 12.613 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.668ns (routing 0.928ns, distribution 0.740ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.492     4.376    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[18]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.668    12.613    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[18]/C
+                         clock pessimism              0.368    12.981    
+                         clock uncertainty           -0.035    12.946    
+    SLICE_X47Y28         FDRE (Setup_CFF_SLICEL_C_R)
+                                                     -0.074    12.872    counter_inst/count_reg[18]
+  -------------------------------------------------------------------
+                         required time                         12.872    
+                         arrival time                          -4.376    
+  -------------------------------------------------------------------
+                         slack                                  8.496    
+
+Slack (MET) :             8.496ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[19]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.362ns  (logic 0.410ns (30.096%)  route 0.952ns (69.904%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.032ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.613ns = ( 12.613 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.668ns (routing 0.928ns, distribution 0.740ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.492     4.376    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[19]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.668    12.613    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[19]/C
+                         clock pessimism              0.368    12.981    
+                         clock uncertainty           -0.035    12.946    
+    SLICE_X47Y28         FDRE (Setup_DFF_SLICEL_C_R)
+                                                     -0.074    12.872    counter_inst/count_reg[19]
+  -------------------------------------------------------------------
+                         required time                         12.872    
+                         arrival time                          -4.376    
+  -------------------------------------------------------------------
+                         slack                                  8.496    
+
+Slack (MET) :             8.498ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[12]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.363ns  (logic 0.410ns (30.074%)  route 0.953ns (69.926%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.029ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.616ns = ( 12.616 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.671ns (routing 0.928ns, distribution 0.743ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.493     4.377    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[12]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.671    12.616    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[12]/C
+                         clock pessimism              0.368    12.984    
+                         clock uncertainty           -0.035    12.949    
+    SLICE_X47Y27         FDRE (Setup_EFF_SLICEL_C_R)
+                                                     -0.074    12.875    counter_inst/count_reg[12]
+  -------------------------------------------------------------------
+                         required time                         12.875    
+                         arrival time                          -4.377    
+  -------------------------------------------------------------------
+                         slack                                  8.498    
+
+Slack (MET) :             8.498ns  (required time - arrival time)
+  Source:                 counter_inst/count_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[13]/R
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (pl_clk rise@10.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        1.363ns  (logic 0.410ns (30.074%)  route 0.953ns (69.926%))
+  Logic Levels:           3  (LUT2=1 LUT6=2)
+  Clock Path Skew:        -0.029ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.616ns = ( 12.616 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.014ns
+    Clock Pessimism Removal (CPR):    0.368ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.886ns (routing 1.024ns, distribution 0.862ns)
+  Clock Net Delay (Destination): 1.671ns (routing 0.928ns, distribution 0.743ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.886     3.014    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.079     3.093 r  counter_inst/count_reg[2]/Q
+                         net (fo=2, routed)           0.125     3.218    counter_inst/count_reg[2]
+    SLICE_X48Y26         LUT6 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.152     3.370 r  counter_inst/count[0]_i_5/O
+                         net (fo=1, routed)           0.251     3.621    counter_inst/count[0]_i_5_n_0
+    SLICE_X47Y29         LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.090     3.711 r  counter_inst/count[0]_i_3/O
+                         net (fo=2, routed)           0.084     3.795    counter_inst/led
+    SLICE_X47Y29         LUT2 (Prop_D6LUT_SLICEL_I0_O)
+                                                      0.089     3.884 r  counter_inst/count[0]_i_1/O
+                         net (fo=26, routed)          0.493     4.377    counter_inst/count[0]_i_1_n_0
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[13]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)    10.000    10.000 r  
+    D7                                                0.000    10.000 r  clk_p (IN)
+                         net (fo=0)                   0.079    10.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519    10.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040    10.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283    10.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    10.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.671    12.616    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[13]/C
+                         clock pessimism              0.368    12.984    
+                         clock uncertainty           -0.035    12.949    
+    SLICE_X47Y27         FDRE (Setup_FFF_SLICEL_C_R)
+                                                     -0.074    12.875    counter_inst/count_reg[13]
+  -------------------------------------------------------------------
+                         required time                         12.875    
+                         arrival time                          -4.377    
+  -------------------------------------------------------------------
+                         slack                                  8.498    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.058ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[25]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[25]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.110ns  (logic 0.056ns (50.980%)  route 0.054ns (49.021%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.929ns
+    Source Clock Delay      (SCD):    1.615ns
+    Clock Pessimism Removal (CPR):    0.308ns
+  Clock Net Delay (Source):      1.035ns (routing 0.563ns, distribution 0.472ns)
+  Clock Net Delay (Destination): 1.171ns (routing 0.629ns, distribution 0.542ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.035     1.615    counter_inst/clk
+    SLICE_X47Y29         FDRE                                         r  counter_inst/count_reg[25]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y29         FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.039     1.654 r  counter_inst/count_reg[25]/Q
+                         net (fo=2, routed)           0.047     1.701    counter_inst/count_reg[25]
+    SLICE_X47Y29         CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[1])
+                                                      0.017     1.718 r  counter_inst/count_reg[24]_i_1/O[1]
+                         net (fo=1, routed)           0.007     1.725    counter_inst/count_reg[24]_i_1_n_14
+    SLICE_X47Y29         FDRE                                         r  counter_inst/count_reg[25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.171     1.929    counter_inst/clk
+    SLICE_X47Y29         FDRE                                         r  counter_inst/count_reg[25]/C
+                         clock pessimism             -0.308     1.621    
+    SLICE_X47Y29         FDRE (Hold_BFF_SLICEL_C_D)
+                                                      0.046     1.667    counter_inst/count_reg[25]
+  -------------------------------------------------------------------
+                         required time                         -1.667    
+                         arrival time                           1.725    
+  -------------------------------------------------------------------
+                         slack                                  0.058    
+
+Slack (MET) :             0.059ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[11]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.111ns  (logic 0.056ns (50.595%)  route 0.055ns (49.405%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.935ns
+    Source Clock Delay      (SCD):    1.620ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.040ns (routing 0.563ns, distribution 0.477ns)
+  Clock Net Delay (Destination): 1.177ns (routing 0.629ns, distribution 0.548ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.040     1.620    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y27         FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.039     1.659 r  counter_inst/count_reg[11]/Q
+                         net (fo=2, routed)           0.048     1.707    counter_inst/count_reg[11]
+    SLICE_X47Y27         CARRY8 (Prop_CARRY8_SLICEL_S[3]_O[3])
+                                                      0.017     1.724 r  counter_inst/count_reg[8]_i_1/O[3]
+                         net (fo=1, routed)           0.007     1.731    counter_inst/count_reg[8]_i_1_n_12
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.177     1.935    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[11]/C
+                         clock pessimism             -0.310     1.626    
+    SLICE_X47Y27         FDRE (Hold_DFF_SLICEL_C_D)
+                                                      0.046     1.672    counter_inst/count_reg[11]
+  -------------------------------------------------------------------
+                         required time                         -1.672    
+                         arrival time                           1.731    
+  -------------------------------------------------------------------
+                         slack                                  0.059    
+
+Slack (MET) :             0.059ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[19]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[19]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.111ns  (logic 0.056ns (50.595%)  route 0.055ns (49.405%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.934ns
+    Source Clock Delay      (SCD):    1.619ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.039ns (routing 0.563ns, distribution 0.476ns)
+  Clock Net Delay (Destination): 1.176ns (routing 0.629ns, distribution 0.547ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.039     1.619    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[19]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y28         FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.039     1.658 r  counter_inst/count_reg[19]/Q
+                         net (fo=2, routed)           0.048     1.706    counter_inst/count_reg[19]
+    SLICE_X47Y28         CARRY8 (Prop_CARRY8_SLICEL_S[3]_O[3])
+                                                      0.017     1.723 r  counter_inst/count_reg[16]_i_1/O[3]
+                         net (fo=1, routed)           0.007     1.730    counter_inst/count_reg[16]_i_1_n_12
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.176     1.934    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[19]/C
+                         clock pessimism             -0.310     1.625    
+    SLICE_X47Y28         FDRE (Hold_DFF_SLICEL_C_D)
+                                                      0.046     1.671    counter_inst/count_reg[19]
+  -------------------------------------------------------------------
+                         required time                         -1.671    
+                         arrival time                           1.730    
+  -------------------------------------------------------------------
+                         slack                                  0.059    
+
+Slack (MET) :             0.059ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[3]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.111ns  (logic 0.056ns (50.595%)  route 0.055ns (49.405%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.936ns
+    Source Clock Delay      (SCD):    1.621ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.041ns (routing 0.563ns, distribution 0.478ns)
+  Clock Net Delay (Destination): 1.178ns (routing 0.629ns, distribution 0.549ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.041     1.621    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.039     1.660 r  counter_inst/count_reg[3]/Q
+                         net (fo=2, routed)           0.048     1.708    counter_inst/count_reg[3]
+    SLICE_X47Y26         CARRY8 (Prop_CARRY8_SLICEL_S[3]_O[3])
+                                                      0.017     1.725 r  counter_inst/count_reg[0]_i_2/O[3]
+                         net (fo=1, routed)           0.007     1.732    counter_inst/count_reg[0]_i_2_n_12
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.178     1.936    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[3]/C
+                         clock pessimism             -0.310     1.627    
+    SLICE_X47Y26         FDRE (Hold_DFF_SLICEL_C_D)
+                                                      0.046     1.673    counter_inst/count_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.673    
+                         arrival time                           1.732    
+  -------------------------------------------------------------------
+                         slack                                  0.059    
+
+Slack (MET) :             0.059ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[23]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[23]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.111ns  (logic 0.056ns (50.520%)  route 0.055ns (49.480%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.938ns
+    Source Clock Delay      (SCD):    1.622ns
+    Clock Pessimism Removal (CPR):    0.311ns
+  Clock Net Delay (Source):      1.042ns (routing 0.563ns, distribution 0.479ns)
+  Clock Net Delay (Destination): 1.180ns (routing 0.629ns, distribution 0.551ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.042     1.622    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[23]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y28         FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.039     1.661 r  counter_inst/count_reg[23]/Q
+                         net (fo=2, routed)           0.048     1.709    counter_inst/count_reg[23]
+    SLICE_X47Y28         CARRY8 (Prop_CARRY8_SLICEL_S[7]_O[7])
+                                                      0.017     1.726 r  counter_inst/count_reg[16]_i_1/O[7]
+                         net (fo=1, routed)           0.007     1.733    counter_inst/count_reg[16]_i_1_n_8
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.180     1.938    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[23]/C
+                         clock pessimism             -0.311     1.628    
+    SLICE_X47Y28         FDRE (Hold_HFF_SLICEL_C_D)
+                                                      0.046     1.674    counter_inst/count_reg[23]
+  -------------------------------------------------------------------
+                         required time                         -1.674    
+                         arrival time                           1.733    
+  -------------------------------------------------------------------
+                         slack                                  0.059    
+
+Slack (MET) :             0.059ns  (arrival time - required time)
+  Source:                 reset_sync_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/led_reg/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.159ns  (logic 0.063ns (39.520%)  route 0.096ns (60.480%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.053ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.938ns
+    Source Clock Delay      (SCD):    1.618ns
+    Clock Pessimism Removal (CPR):    0.267ns
+  Clock Net Delay (Source):      1.038ns (routing 0.563ns, distribution 0.475ns)
+  Clock Net Delay (Destination): 1.180ns (routing 0.629ns, distribution 0.551ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.038     1.618    clk
+    SLICE_X48Y31         FDRE                                         r  reset_sync_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y31         FDRE (Prop_AFF2_SLICEM_C_Q)
+                                                      0.039     1.657 r  reset_sync_reg[1]/Q
+                         net (fo=2, routed)           0.087     1.745    counter_inst/out[0]
+    SLICE_X48Y29         LUT3 (Prop_D5LUT_SLICEM_I0_O)
+                                                      0.024     1.769 r  counter_inst/led_i_1/O
+                         net (fo=1, routed)           0.009     1.778    counter_inst/led_i_1_n_0
+    SLICE_X48Y29         FDRE                                         r  counter_inst/led_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.180     1.938    counter_inst/clk
+    SLICE_X48Y29         FDRE                                         r  counter_inst/led_reg/C
+                         clock pessimism             -0.267     1.672    
+    SLICE_X48Y29         FDRE (Hold_DFF2_SLICEM_C_D)
+                                                      0.047     1.719    counter_inst/led_reg
+  -------------------------------------------------------------------
+                         required time                         -1.719    
+                         arrival time                           1.778    
+  -------------------------------------------------------------------
+                         slack                                  0.059    
+
+Slack (MET) :             0.060ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[17]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[17]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.112ns  (logic 0.056ns (50.142%)  route 0.056ns (49.858%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.934ns
+    Source Clock Delay      (SCD):    1.619ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.039ns (routing 0.563ns, distribution 0.476ns)
+  Clock Net Delay (Destination): 1.176ns (routing 0.629ns, distribution 0.547ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.039     1.619    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[17]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y28         FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.039     1.658 r  counter_inst/count_reg[17]/Q
+                         net (fo=2, routed)           0.049     1.707    counter_inst/count_reg[17]
+    SLICE_X47Y28         CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[1])
+                                                      0.017     1.724 r  counter_inst/count_reg[16]_i_1/O[1]
+                         net (fo=1, routed)           0.007     1.731    counter_inst/count_reg[16]_i_1_n_14
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.176     1.934    counter_inst/clk
+    SLICE_X47Y28         FDRE                                         r  counter_inst/count_reg[17]/C
+                         clock pessimism             -0.310     1.625    
+    SLICE_X47Y28         FDRE (Hold_BFF_SLICEL_C_D)
+                                                      0.046     1.671    counter_inst/count_reg[17]
+  -------------------------------------------------------------------
+                         required time                         -1.671    
+                         arrival time                           1.731    
+  -------------------------------------------------------------------
+                         slack                                  0.060    
+
+Slack (MET) :             0.060ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[1]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.112ns  (logic 0.056ns (50.142%)  route 0.056ns (49.858%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.936ns
+    Source Clock Delay      (SCD):    1.621ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.041ns (routing 0.563ns, distribution 0.478ns)
+  Clock Net Delay (Destination): 1.178ns (routing 0.629ns, distribution 0.549ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.041     1.621    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y26         FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.039     1.660 r  counter_inst/count_reg[1]/Q
+                         net (fo=2, routed)           0.049     1.709    counter_inst/count_reg[1]
+    SLICE_X47Y26         CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[1])
+                                                      0.017     1.726 r  counter_inst/count_reg[0]_i_2/O[1]
+                         net (fo=1, routed)           0.007     1.733    counter_inst/count_reg[0]_i_2_n_14
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.178     1.936    counter_inst/clk
+    SLICE_X47Y26         FDRE                                         r  counter_inst/count_reg[1]/C
+                         clock pessimism             -0.310     1.627    
+    SLICE_X47Y26         FDRE (Hold_BFF_SLICEL_C_D)
+                                                      0.046     1.673    counter_inst/count_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.673    
+                         arrival time                           1.733    
+  -------------------------------------------------------------------
+                         slack                                  0.060    
+
+Slack (MET) :             0.060ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[9]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.112ns  (logic 0.056ns (50.142%)  route 0.056ns (49.858%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.935ns
+    Source Clock Delay      (SCD):    1.620ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.040ns (routing 0.563ns, distribution 0.477ns)
+  Clock Net Delay (Destination): 1.177ns (routing 0.629ns, distribution 0.548ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.040     1.620    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[9]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y27         FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.039     1.659 r  counter_inst/count_reg[9]/Q
+                         net (fo=2, routed)           0.049     1.708    counter_inst/count_reg[9]
+    SLICE_X47Y27         CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[1])
+                                                      0.017     1.725 r  counter_inst/count_reg[8]_i_1/O[1]
+                         net (fo=1, routed)           0.007     1.732    counter_inst/count_reg[8]_i_1_n_14
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.177     1.935    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[9]/C
+                         clock pessimism             -0.310     1.626    
+    SLICE_X47Y27         FDRE (Hold_BFF_SLICEL_C_D)
+                                                      0.046     1.672    counter_inst/count_reg[9]
+  -------------------------------------------------------------------
+                         required time                         -1.672    
+                         arrival time                           1.732    
+  -------------------------------------------------------------------
+                         slack                                  0.060    
+
+Slack (MET) :             0.061ns  (arrival time - required time)
+  Source:                 counter_inst/count_reg[10]/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            counter_inst/count_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             pl_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (pl_clk rise@0.000ns - pl_clk rise@0.000ns)
+  Data Path Delay:        0.113ns  (logic 0.056ns (49.697%)  route 0.057ns (50.303%))
+  Logic Levels:           1  (CARRY8=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.935ns
+    Source Clock Delay      (SCD):    1.620ns
+    Clock Pessimism Removal (CPR):    0.310ns
+  Clock Net Delay (Source):      1.040ns (routing 0.563ns, distribution 0.477ns)
+  Clock Net Delay (Destination): 1.177ns (routing 0.629ns, distribution 0.548ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.040     1.620    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X47Y27         FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.039     1.659 r  counter_inst/count_reg[10]/Q
+                         net (fo=2, routed)           0.050     1.709    counter_inst/count_reg[10]
+    SLICE_X47Y27         CARRY8 (Prop_CARRY8_SLICEL_S[2]_O[2])
+                                                      0.017     1.726 r  counter_inst/count_reg[8]_i_1/O[2]
+                         net (fo=1, routed)           0.007     1.733    counter_inst/count_reg[8]_i_1_n_13
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.177     1.935    counter_inst/clk
+    SLICE_X47Y27         FDRE                                         r  counter_inst/count_reg[10]/C
+                         clock pessimism             -0.310     1.626    
+    SLICE_X47Y27         FDRE (Hold_CFF_SLICEL_C_D)
+                                                      0.046     1.672    counter_inst/count_reg[10]
+  -------------------------------------------------------------------
+                         required time                         -1.672    
+                         arrival time                           1.733    
+  -------------------------------------------------------------------
+                         slack                                  0.061    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         pl_clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk_p }
+
+Check Type        Corner  Lib Pin   Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
+Min Period        n/a     BUFGCE/I  n/a            1.290         10.000      8.710      BUFGCE_X0Y56  clock_inst/global_buffer/I
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X48Y31  reset_sync_reg[0]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X48Y31  reset_sync_reg[1]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y26  counter_inst/count_reg[0]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[10]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[11]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[12]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[13]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[14]/C
+Min Period        n/a     FDRE/C    n/a            0.550         10.000      9.450      SLICE_X47Y27  counter_inst/count_reg[15]/C
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[0]/C
+Low Pulse Width   Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[0]/C
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[1]/C
+Low Pulse Width   Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[1]/C
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y26  counter_inst/count_reg[0]/C
+Low Pulse Width   Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y26  counter_inst/count_reg[0]/C
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[10]/C
+Low Pulse Width   Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[10]/C
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[11]/C
+Low Pulse Width   Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[11]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[0]/C
+High Pulse Width  Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[0]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[1]/C
+High Pulse Width  Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X48Y31  reset_sync_reg[1]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y26  counter_inst/count_reg[0]/C
+High Pulse Width  Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y26  counter_inst/count_reg[0]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[10]/C
+High Pulse Width  Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[10]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[11]/C
+High Pulse Width  Fast    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X47Y27  counter_inst/count_reg[11]/C
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  pl_clk
+  To Clock:  
+
+Max Delay             1 Endpoint
+Min Delay             1 Endpoint
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 counter_inst/led_reg/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            led
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.863ns  (logic 0.870ns (46.718%)  route 0.993ns (53.282%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.883ns (routing 1.024ns, distribution 0.859ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.629     0.729 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.779    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.779 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.320     1.099    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     1.127 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.883     3.010    counter_inst/clk
+    SLICE_X48Y29         FDRE                                         r  counter_inst/led_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y29         FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.080     3.090 r  counter_inst/led_reg/Q
+                         net (fo=2, routed)           0.993     4.083    led_OBUF
+    AF5                  OBUF (Prop_OUTBUF_HPIOB_S_I_O)
+                                                      0.790     4.873 r  led_OBUF_inst/O
+                         net (fo=0)                   0.000     4.873    led
+    AF5                                                               r  led (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 counter_inst/led_reg/C
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            led
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.824ns  (logic 0.406ns (49.203%)  route 0.419ns (50.797%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.042ns (routing 0.563ns, distribution 0.479ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.295     0.374 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.414    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.414 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.149     0.563    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.580 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.042     1.622    counter_inst/clk
+    SLICE_X48Y29         FDRE                                         r  counter_inst/led_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y29         FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.041     1.663 r  counter_inst/led_reg/Q
+                         net (fo=2, routed)           0.419     2.082    led_OBUF
+    AF5                  OBUF (Prop_OUTBUF_HPIOB_S_I_O)
+                                                      0.365     2.447 r  led_OBUF_inst/O
+                         net (fo=0)                   0.000     2.447    led
+    AF5                                                               r  led (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  pl_clk
+
+Max Delay             1 Endpoint
+Min Delay             1 Endpoint
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 resetn
+                            (input port)
+  Destination:            reset_sync_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.737ns  (logic 0.600ns (34.528%)  route 1.137ns (65.472%))
+  Logic Levels:           2  (IBUFCTRL=1 INBUF=1)
+  Clock Path Skew:        2.610ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.610ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Destination): 1.665ns (routing 0.928ns, distribution 0.737ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AB1                                               0.000     0.000 r  resetn (IN)
+                         net (fo=0)                   0.000     0.000    resetn_IBUF_inst/I
+    AB1                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.600     0.600 r  resetn_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.600    resetn_IBUF_inst/OUT
+    AB1                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.600 r  resetn_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           1.137     1.737    resetn_IBUF
+    SLICE_X48Y31         FDRE                                         r  reset_sync_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.079     0.079    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.519     0.598 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.040     0.638    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.638 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.283     0.921    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.945 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.665     2.610    clk
+    SLICE_X48Y31         FDRE                                         r  reset_sync_reg[0]/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 resetn
+                            (input port)
+  Destination:            reset_sync_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by pl_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.612ns  (logic 0.152ns (24.806%)  route 0.460ns (75.194%))
+  Logic Levels:           2  (IBUFCTRL=1 INBUF=1)
+  Clock Path Skew:        1.934ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.934ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Clock Net Delay (Destination): 1.176ns (routing 0.629ns, distribution 0.547ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AB1                                               0.000     0.000 r  resetn (IN)
+                         net (fo=0)                   0.000     0.000    resetn_IBUF_inst/I
+    AB1                  INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.152     0.152 r  resetn_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.152    resetn_IBUF_inst/OUT
+    AB1                  IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.152 r  resetn_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.460     0.612    resetn_IBUF
+    SLICE_X48Y31         FDRE                                         r  reset_sync_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock pl_clk rise edge)     0.000     0.000 r  
+    D7                                                0.000     0.000 r  clk_p (IN)
+                         net (fo=0)                   0.100     0.100    clock_inst/diff_buffer/I
+    HPIOBDIFFINBUF_X0Y60 DIFFINBUF (Prop_DIFFINBUF_HPIOBDIFFINBUF_DIFF_IN_P_O)
+                                                      0.400     0.500 r  clock_inst/diff_buffer/DIFFINBUF_INST/O
+                         net (fo=1, routed)           0.050     0.550    clock_inst/diff_buffer/OUT
+    D7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.550 r  clock_inst/diff_buffer/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.189     0.739    clock_inst/clk_single
+    BUFGCE_X0Y56         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.758 r  clock_inst/global_buffer/O
+    X1Y0 (CLOCK_ROOT)    net (fo=29, routed)          1.176     1.934    clk
+    SLICE_X48Y31         FDRE                                         r  reset_sync_reg[0]/C
+
+
+
+
+

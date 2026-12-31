@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec 22 20:27:14 2026
+# Process ID         : 15281
+# Current directory  : /home/sulav/02_DIFF_CLK/02_DIFF_CLK.runs/impl_1
+# Command line       : vivado -log diff_clk_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source diff_clk_top.tcl -notrace
+# Log file           : /home/sulav/02_DIFF_CLK/02_DIFF_CLK.runs/impl_1/diff_clk_top.vdi
+# Journal file       : /home/sulav/02_DIFF_CLK/02_DIFF_CLK.runs/impl_1/vivado.jou
+# Running On         : sulav-neupane-FPGAlab
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 8840HX with Radeon Graphics
+# CPU Frequency      : 2894.514 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 6
+# Host memory        : 8321 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 12616 MB
+# Available Virtual  : 7066 MB
+#-----------------------------------------------------------
+source diff_clk_top.tcl -notrace
